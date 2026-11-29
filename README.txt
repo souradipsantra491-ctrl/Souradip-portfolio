@@ -1,0 +1,1 @@
+HOW TO RUN\n1. Extract the ZIP file.\n2. Open the portfolio_recreation folder in VS Code.\n3. Open index.html in your browser (or use Live Server).\n\nThe portrait crop is taken from your supplied reference screenshot. Replace assets/portrait-reference.jpg with your own transparent portrait for a closer personal result.\n
